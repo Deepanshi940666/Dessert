@@ -1,0 +1,26 @@
+body{
+    padding:0;
+    margin: 3vmin;
+    background-color: #fefae0;
+}
+
+#logo{
+    border: 2px solid #99582a;
+}
+
+#login{
+    height: 8vmin;
+    width: 12vmin;
+    background-color: #99582a;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-size: medium;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;   
+    justify-content: center; 
+    gap: 10vmin;   
+}
+
